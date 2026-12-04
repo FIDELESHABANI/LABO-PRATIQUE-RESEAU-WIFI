@@ -1,0 +1,26 @@
+# LABO PRATIQUE RÉSEAU WIFI
+
+Laboratoire pratique de réseau informatique sur **matériel réel**.
+
+## À propos
+Ce dépôt documente ma pratique, projet par projet : configuration, tests, problèmes rencontrés et solutions. Il évolue au fil de mon avancement.
+
+## Matériel utilisé
+- Routeurs
+- Switchs
+- Points d'accès (Ubiquiti, D-Link)
+- Applications de gestion associées
+
+## Pour les recruteurs
+Chaque projet aura son propre dossier avec :
+- l'objectif et le matériel
+- le schéma réseau
+- les étapes de configuration
+- les captures d'écran et les tests
+- les problèmes rencontrés et leurs solutions
+
+## Statut
+🟡 Laboratoire en cours de mise en place.
+
+## Confidentialité
+Les mots de passe, adresses MAC, numéros de série et autres données sensibles sont masqués.
