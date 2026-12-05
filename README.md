@@ -30,4 +30,5 @@ Les mots de passe, adresses MAC, numéros de série et autres données sensibles
 | N° | Projet | Statut |
 |----|--------|--------|
 | 1 | [Routeur D-Link : accès et état de la connexion](./01-routeur-dlink-acces-etat/) | ✅ Réalisé (pertes Internet non résolues) |
-| 2 | LAN et DHCP | ⚪ À venir |
+| 2 | [LAN et DHCP : réservation d'adresse](./02-lan-dhcp/) | ✅ Réalisé |
+| 3 | Wi-Fi 2,4 GHz et 5 GHz | ⚪ À venir |
